@@ -59,6 +59,7 @@ dnf:
       - shim-unsigned-aarch64
       - bcm283x-firmware
       - bcm283x-overlays
+      - bcm2712-firmware
       - "@arm-tools"
     x86_64:
       - grub2-efi-x64

@@ -66,7 +66,7 @@ jobs:
             variant: ports/chromebook/sc7180/plasma
           - arch: x86_64
             variant: ports/chromebook/sc7180/xfce
-    runs-on: ${{ matrix.arch == 'x86_64' && 'cirun-x86-64-lg' || 'ubuntu-22.04-arm' }}
+    runs-on: ${{ matrix.arch == 'x86_64' && format('cirun-x86-64-lg--{0}', github.run_id) || 'ubuntu-22.04-arm' }}
     container:
       image: ghcr.io/fyralabs/katsu:0.11.1
       # Pass /dev from host to container
@@ -140,7 +140,7 @@ jobs:
             variant: ports/surface/plasma-live
           - arch: aarch64
             variant: ports/surface/xfce-live
-    runs-on: ${{ matrix.arch == 'x86_64' && 'cirun-x86-64-lg' || 'ubuntu-22.04-arm' }}
+    runs-on: ${{ matrix.arch == 'x86_64' && format('cirun-x86-64-lg--{0}', github.run_id) || 'ubuntu-22.04-arm' }}
     container:
       image: ghcr.io/fyralabs/katsu:0.11.1
       # Pass /dev from host to container
@@ -275,7 +275,7 @@ jobs:
   #### LIVE ISO PUSH ####
 
   push-image:
-    runs-on: cirun-x86-64-lg-disk
+    runs-on: cirun-x86-64-lg-disk--${{ github.run_id }}
     container:
       image: ghcr.io/fyralabs/katsu:0.11.1
     environment: production

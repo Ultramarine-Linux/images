@@ -17,7 +17,7 @@ scripts:
       file: ../base/grub-setup.sh
     - id: u-boot
       name: Install RPi and Pinebook Pro U-Boot
-      file: uboot.sh
+      file: ../base/uboot.sh
 
 disk:
   size: 16GB

@@ -16,7 +16,3 @@ kernel_cmdline: "quiet rhgb"
 dnf:
   releasever: 45
   exec: dnf5
-  exclude:
-    - ultramarine-release-identity-xfce
-  packages:
-    - ultramarine-release-identity-xfce-chromebook

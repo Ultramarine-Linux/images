@@ -7,6 +7,7 @@ dnf:
     - "@ultramarine-plasma-no-flatpak-apps"
     - ultramarine-release-plasma
     - ultramarine-kcm-location
+    - ultramarine-release-identity-plasma
   exclude:
     - ibus
     - ibus-mozc

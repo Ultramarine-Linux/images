@@ -16,6 +16,7 @@ dnf:
     - google-noto-sans-math-fonts
     - google-noto-sans-symbols-fonts
     - google-noto-sans-symbols2-fonts
+    - ultramarine-office-installer
     #- adobe-source-han-sans-fonts
     #- adobe-source-han-serif-fonts
   exclude: # to save space

@@ -38,9 +38,7 @@ dnf:
     - livesys-scripts
     - rsync
     - nano
-    # for drivers and other stuff
     - kernel
-    - kernel-devel-matched
     # UMSS
     - um
     - umdive

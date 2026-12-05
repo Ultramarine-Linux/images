@@ -283,7 +283,7 @@ jobs:
       - live-iso
       - image
       - tar
-    if: always() && github.event_name == 'push'
+    if: always() && github.event_name != 'pull_request'
 
     steps:
       - name: Download artifacts

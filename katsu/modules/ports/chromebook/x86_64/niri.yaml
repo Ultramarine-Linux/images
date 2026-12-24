@@ -3,11 +3,10 @@ builder: dnf
 import:
   - ../chromebook.yaml
   - ../../../niri/niri-live.yaml
-  - ../../../niri/base-disk-x86_64.yaml
 
 distro: Ultramarine Niri 45 for Chromebook
 
-out_file: ultramarine-cb-niri-45.img
+out_file: ultramarine-cb-niri-45-live.iso
 
 bootloader: grub
 

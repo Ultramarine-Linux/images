@@ -3,11 +3,10 @@ builder: dnf
 import:
   - ../chromebook.yaml
   - ../../../gnome/gnome-live.yaml
-  - ../../../gnome/base-disk-x86_64.yaml
 
 distro: Ultramarine GNOME Cheetah (Chromebook Edition)
 
-out_file: ultramarine-cb-gnome-cheetah.img
+out_file: ultramarine-cb-gnome-cheetah-live.iso
 
 bootloader: grub
 

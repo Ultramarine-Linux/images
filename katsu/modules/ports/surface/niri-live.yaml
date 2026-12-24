@@ -7,9 +7,9 @@ import:
   - ../../niri/niri.yaml
   - surface.yaml
 
-distro: Ultramarine Niri 45 for Surface
+distro: Ultramarine Niri Cheetah for Surface
 
-out_file: ultramarine-surface-niri-45.iso
+out_file: ultramarine-surface-niri-cheetah.iso
 
 bootloader: grub
 
@@ -31,5 +31,5 @@ scripts:
       file: ../../niri/./niri-live-anaconda.sh
 
 dnf:
-  releasever: 45
+  releasever: rawhide
   exec: dnf5

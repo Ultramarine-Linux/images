@@ -4,7 +4,7 @@ import:
   - ../chromebook.yaml
   - ../../../gnome/gnome-live.yaml
 
-distro: Ultramarine GNOME Cheetah (Chromebook Edition)
+distro: Ultramarine GNOME Cheetah for Chromebook
 
 out_file: ultramarine-cb-gnome-cheetah-live.iso
 

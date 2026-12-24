@@ -1,5 +1,5 @@
 builder: dnf
-distro: Ultramarine Niri 45
+distro: Ultramarine Niri Cheetah
 
 import:
   - ../base/base.yaml
@@ -39,6 +39,6 @@ disk:
       mountpoint: /
 
 dnf:
-  releasever: 45
+  releasever: rawhide
   exec: dnf5
   arch: aarch64

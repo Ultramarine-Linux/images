@@ -4,14 +4,14 @@ import:
   - ../chromebook.yaml
   - ../../../niri/niri-live.yaml
 
-distro: Ultramarine Niri 45 for Chromebook
+distro: Ultramarine Niri Cheetah for Chromebook
 
-out_file: ultramarine-cb-niri-45-live.iso
+out_file: ultramarine-cb-niri-cheetah-live.iso
 
 bootloader: grub
 
 kernel_cmdline: "quiet rhgb"
 
 dnf:
-  releasever: 45
+  releasever: rawhide
   exec: dnf5

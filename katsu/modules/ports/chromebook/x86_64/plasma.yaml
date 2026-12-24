@@ -4,7 +4,7 @@ import:
   - ../chromebook.yaml
   - ../../../plasma/plasma-live.yaml
 
-distro: Ultramarine Cheetah (Chromebook Edition)
+distro: Ultramarine Cheetah for Chromebook
 
 out_file: ultramarine-cb-cheetah-live.iso
 

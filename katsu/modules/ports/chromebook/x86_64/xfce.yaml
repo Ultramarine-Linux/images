@@ -4,7 +4,7 @@ import:
   - ../chromebook.yaml
   - ../../../xfce/xfce-live.yaml
 
-distro: Ultramarine Xfce Cheetah (Chromebook Edition)
+distro: Ultramarine Xfce Cheetah for Chromebook
 
 out_file: ultramarine-cb-xfce-cheetah-live.iso
 

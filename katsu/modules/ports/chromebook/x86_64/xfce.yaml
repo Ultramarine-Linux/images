@@ -3,11 +3,10 @@ builder: dnf
 import:
   - ../chromebook.yaml
   - ../../../xfce/xfce-live.yaml
-  - ../../../xfce/base-disk-x86_64.yaml
 
-distro: Ultramarine Xfce Cheetah (Chromebook Edition)
+distro: Ultramarine Xfce Cheetah for Chromebook
 
-out_file: ultramarine-cbe-xfce-cheetah.img
+out_file: ultramarine-cb-xfce-cheetah-live.iso
 
 bootloader: grub
 

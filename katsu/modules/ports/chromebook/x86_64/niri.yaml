@@ -3,16 +3,15 @@ builder: dnf
 import:
   - ../chromebook.yaml
   - ../../../niri/niri-live.yaml
-  - ../../../niri/base-disk-x86_64.yaml
 
-distro: Ultramarine Niri 45 for Chromebook
+distro: Ultramarine Niri Cheetah for Chromebook
 
-out_file: ultramarine-cb-niri-45.img
+out_file: ultramarine-cb-niri-cheetah-live.iso
 
 bootloader: grub
 
 kernel_cmdline: "quiet rhgb"
 
 dnf:
-  releasever: 45
+  releasever: rawhide
   exec: dnf5

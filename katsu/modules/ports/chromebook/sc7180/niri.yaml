@@ -5,14 +5,14 @@ import:
   - ../../../niri/niri.yaml
   - ../../../niri/base-disk-aarch64.yaml
 
-distro: Ultramarine Niri 45 for sc7180 Chromebook
+distro: Ultramarine Niri Cheetah for sc7180 Chromebook
 
-out_file: ultramarine-cb-sc7180-niri-45.img
+out_file: ultramarine-cb-sc7180-niri-cheetah.img
 
 bootloader: grub
 
 kernel_cmdline: "quiet rhgb"
 
 dnf:
-  releasever: 45
+  releasever: rawhide
   exec: dnf5

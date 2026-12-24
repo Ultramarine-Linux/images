@@ -7,9 +7,9 @@ import:
   - ../live/readymade.yaml
   - niri.yaml
 
-distro: Ultramarine Niri 45
+distro: Ultramarine Niri Cheetah
 
-out_file: ultramarine-niri-45-live.iso
+out_file: ultramarine-niri-cheetah-live.iso
 
 bootloader: grub
 
@@ -28,5 +28,5 @@ scripts:
       file: niri-live.sh
 
 dnf:
-  releasever: 45
+  releasever: rawhide
   exec: dnf5

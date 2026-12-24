@@ -7,9 +7,9 @@ import:
   - ../live/anaconda.yaml
   - niri.yaml
 
-distro: Ultramarine Niri 45
+distro: Ultramarine Niri Cheetah
 
-out_file: ultramarine-niri-45-live-anaconda.iso
+out_file: ultramarine-niri-cheetah-live-anaconda.iso
 
 bootloader: grub
 
@@ -31,5 +31,5 @@ scripts:
       file: niri-live-anaconda.sh
 
 dnf:
-  releasever: 45
+  releasever: rawhide
   exec: dnf5

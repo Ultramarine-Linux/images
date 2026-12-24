@@ -3,11 +3,10 @@ builder: dnf
 import:
   - ../chromebook.yaml
   - ../../../plasma/plasma-live.yaml
-  - ../../../plasma/base-disk-x86_64.yaml
 
-distro: Ultramarine Cheetah (Chromebook Edition)
+distro: Ultramarine Cheetah for Chromebook
 
-out_file: ultramarine-cb-cheetah.img
+out_file: ultramarine-cb-cheetah-live.iso
 
 bootloader: grub
 

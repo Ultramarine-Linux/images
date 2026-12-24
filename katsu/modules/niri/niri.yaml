@@ -1,5 +1,5 @@
 dnf:
-  releasever: 45
+  releasever: rawhide
   exec: dnf5
   packages:
     - "@ultramarine-niri-product-environment"

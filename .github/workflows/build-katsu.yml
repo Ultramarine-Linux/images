@@ -189,7 +189,7 @@ jobs:
       - name: ${{ env.KATSU_BUILD_TASK_NAME }}
         run: |
           if echo "${{ matrix.variant }}" | grep -q "^ports/chromebook/"; then
-            dnf install -y submarine gpt-image
+            dnf install -y submarine python3-gpt-image
           fi
 
           # loop device fix
